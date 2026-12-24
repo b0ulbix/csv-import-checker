@@ -1,0 +1,5 @@
+sku,name,price,stock,status
+TS-01,T-shirt,19.90,12,active
+TS-02,"Mug, large","8,50",4,active
+TS-01,Cap,12.00,-3,active
+TS-04,,15.00,7,hidden

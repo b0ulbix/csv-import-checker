@@ -1,0 +1,19 @@
+{
+  "name": "csv-import-checker",
+  "version": "1.0.0",
+  "description": "Find the errors in a CSV file before you import it",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "node src/cli.ts",
+    "types": "tsc",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

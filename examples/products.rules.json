@@ -1,0 +1,7 @@
+{
+  "sku": { "required": true, "unique": true },
+  "name": { "required": true },
+  "price": { "required": true, "type": "decimal", "min": 0 },
+  "stock": { "type": "integer", "min": 0 },
+  "status": { "required": true, "oneOf": ["active", "draft"] }
+}
